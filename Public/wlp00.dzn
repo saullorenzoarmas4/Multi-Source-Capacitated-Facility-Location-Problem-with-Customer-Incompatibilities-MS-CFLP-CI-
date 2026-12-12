@@ -1,0 +1,10 @@
+Warehouses = 3;
+Stores = 5;
+
+Capacity = [50, 60, 40];
+FixedCost = [1000, 800, 1200];
+Goods = [15, 20, 10, 25, 5];
+SupplyCost = [| 10, 15, 20 | 12, 18, 22 | 14, 16, 19 | 25, 10, 15 | 30, 20, 10 |];
+
+Incompatibilities = 3;
+IncompatiblePairs = [| 1, 3 | 2, 5 | 4, 5 |];
