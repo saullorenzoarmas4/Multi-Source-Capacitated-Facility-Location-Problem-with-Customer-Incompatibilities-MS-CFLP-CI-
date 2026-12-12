@@ -38,7 +38,7 @@ El problema incorpora dos restricciones clave:
 * **Lenguaje:** `C++`
 * **Documentación:** Memoria técnica y análisis experimental redactados en **LaTeX**.
 
----
+
 
 ## Compilación y Ejecución
 
