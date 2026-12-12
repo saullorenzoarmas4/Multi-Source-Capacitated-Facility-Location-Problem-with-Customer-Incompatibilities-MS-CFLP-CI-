@@ -24,16 +24,14 @@ El problema incorpora dos restricciones clave:
   * `Swap-Clientes` (Intercambio de asignaciones entre dos clientes).
   * `Swap-Instalaciones` (Cierre de una instalación activa y apertura de una inactiva con reasignación).
   * `Eliminación de Incompatibilidad` (Reubicación de clientes conflictivos en plantas de alto coste).
-* **RVND (Random Variable Neighborhood Descent):** Exploración sistemática y aleatoria de las distintas estructuras de vecindad.
-* **GVNS (General Variable Neighborhood Search):** Perturbación mediante reinserción de clientes y fase de mejora guiada por un VND.
+* **RVND (Random Variable Neighborhood Descent):** Exploración estructurada y aleatoria de las distintas estructuras de vecindad.
+* **GVNS (General Variable Neighborhood Search):** Alteración mediante reinserción de clientes y fase de mejora guiada por un VND.
 
 
 ## Tecnologías y Herramientas
 
 * **Lenguaje:** `C++`
 * **Documentación:** Memoria técnica y análisis experimental redactados en **LaTeX**.
-
-
 
 ## Compilación y Ejecución
 
@@ -48,7 +46,6 @@ make
 # Ejecutar sobre una instancia de ejemplo
 ./p05_MS_CFLP_CI  
 ```
-
 
 ## Autor
 
