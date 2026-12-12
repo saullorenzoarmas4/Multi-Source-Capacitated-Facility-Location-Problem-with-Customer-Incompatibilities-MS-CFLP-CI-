@@ -31,7 +31,6 @@ El problema incorpora dos restricciones clave:
 * **RVND (Random Variable Neighborhood Descent):** Exploración sistemática y aleatoria de las distintas estructuras de vecindad.
 * **GVNS (General Variable Neighborhood Search):** Perturbación mediante reinserción de clientes y fase de mejora guiada por un VND.
 
----
 
 ## Tecnologías y Herramientas
 
