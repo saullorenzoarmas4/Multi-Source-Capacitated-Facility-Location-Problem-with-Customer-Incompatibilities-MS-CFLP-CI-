@@ -4,8 +4,6 @@ Implementación y evaluación experimental de algoritmos constructivos, metaheur
 
 Proyecto desarrollado para la asignatura de **Diseño y Análisis de Algoritmos** del Grado en Ingeniería Informática (Universidad de La Laguna, curso 2025-2026).
 
----
-
 ## Descripción del Problema
 
 El **MS-CFLP-CI** es una variante **NP-dificil** del problema clásico de localización de instalaciones capacitadas, con aplicación directa en logística y gestión de residuos. El objetivo es decidir simultáneamente:
@@ -16,8 +14,6 @@ El **MS-CFLP-CI** es una variante **NP-dificil** del problema clásico de locali
 El problema incorpora dos restricciones clave:
 * **Multi-suministro:** Un mismo cliente puede ser abastecido de forma fraccionada por múltiples instalaciones abiertas.
 * **Incompatibilidades entre clientes:** Existen pares de clientes que no pueden ser atendidos por la misma instalación, lo que convierte incluso el subproblema de asignación en NP-dificil.
-
----
 
 ## Algoritmos Implementados
 
