@@ -56,12 +56,6 @@ make
 
 ---
 
-## Referencias
-
-* Gjergji, I., et al. (2025). *Large Neighborhood Search for Capacitated Facility Location with Customer Incompatibilities*. GECCO '25, Association for Computing Machinery, pp. 213–221. DOI: `10.1145/3712256.3726355`.
-
----
-
 ## Autor
 
 **Saúl Lorenzo Armas** — Estudiante de Ingeniería Informática, Universidad de La Laguna.
