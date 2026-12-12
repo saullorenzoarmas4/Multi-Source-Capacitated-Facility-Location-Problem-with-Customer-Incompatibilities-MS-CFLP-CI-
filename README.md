@@ -1,6 +1,6 @@
 # Multi-Source-Capacitated-Facility-Location-Problem-with-Customer-Incompatibilities-MS-CFLP-CI-
 
-Implementación y evaluación experimental de algoritmos constructivos, metaheurísticas basadas en búsquedas por entornos y aprendizaje por refuerzo para resolver el **Multi-Source Capacitated Facility Location Problem with Customer Incompatibilities (MS-CFLP-CI)**.
+Implementación y evaluación experimental de algoritmos constructivos, metaheurísticas basadas en búsquedas por entornos para resolver el **Multi-Source Capacitated Facility Location Problem with Customer Incompatibilities (MS-CFLP-CI)**.
 
 Proyecto desarrollado para la asignatura de **Diseño y Análisis de Algoritmos** del Grado en Ingeniería Informática (Universidad de La Laguna, curso 2025-2026).
 
